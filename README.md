@@ -81,7 +81,7 @@ git clone https://github.com/YOUR_USERNAME/Growfinix-PromptPix-AI-Frontend.git
 Move inside the project
 
 ```bash
-cd Growfinix-PromptPix-AI-Frontend
+cd frontend
 ```
 
 Install dependencies
@@ -136,19 +136,6 @@ npm run dev
 - AI Preview
 - Gallery
 - Prompt History
-
----
-
-## 📦 Main Components
-
-| Component | Description |
-|-----------|-------------|
-| Navbar | Navigation Bar |
-| Hero | Landing Section |
-| Generator | Prompt Generator |
-| Gallery | Image Gallery |
-| History | Prompt History |
-| Footer | Footer Section |
 
 ---
 
